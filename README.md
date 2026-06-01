@@ -52,7 +52,7 @@ With 6+ years of experience in enterprise application support, databases, deploy
 
 ## 📚 Education
 
-**M.Tech in Artificial Intelligence & Machine Learning**
+**M.Tech in Artificial Intelligence & Machine Learning, **
 BITS Pilani
 
 ---
@@ -63,14 +63,6 @@ BITS Pilani
 * AWS Cloud Practitioner
 * Microsoft Azure Fundamentals
 * Salesforce Administrator
-
----
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true)
 
 ---
 
