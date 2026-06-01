@@ -52,8 +52,8 @@ With 6+ years of experience in enterprise application support, databases, deploy
 
 ## 📚 Education
 
-**M.Tech in Artificial Intelligence & Machine Learning, **
-BITS Pilani
+**M.Tech in Artificial Intelligence & Machine Learning**
+, BITS Pilani
 
 ---
 
